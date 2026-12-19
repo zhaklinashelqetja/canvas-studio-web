@@ -1,0 +1,17 @@
+{
+	"name": "Canvas Studio",
+	"short_name": "Canvas Studio",
+	"description": "Ein modernes Zeichenprogramm mit Ebenen, Auswahl, Filtern und Export – gebaut mit dem HTML Canvas.",
+	"lang": "de",
+	"start_url": ".",
+	"scope": ".",
+	"display": "standalone",
+	"background_color": "#0e1015",
+	"theme_color": "#0e1015",
+	"categories": ["graphics", "productivity"],
+	"icons": [
+		{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+		{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+		{ "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+	]
+}
