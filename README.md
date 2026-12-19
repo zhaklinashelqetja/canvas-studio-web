@@ -91,3 +91,4 @@ src/
 - Mit `?debug` an der Adresse (z. B. `http://localhost:5173/?debug`) ist die Engine in der Browser-Konsole als `studio` erreichbar – nützlich für Live-Demos, z. B. `studio.layers` oder `studio.selectAll()`.
 - Der Zeitraffer-Export braucht einen Browser mit `MediaRecorder` (Chrome, Edge, Firefox). Er nutzt die letzten 100 Verlaufsschritte.
 - Die Offline-Funktion (Service Worker) ist nur in der gebauten Version aktiv (`npm run build` + `npm run preview` bzw. online), nicht im Dev-Server.
+# canvas-studio-web
